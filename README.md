@@ -47,7 +47,7 @@
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=22ghpciw4rvvnvfd6bfzpl7ty&amp;theme=radical&amp;width=540&amp;radius=0" alt="Spotify recently played" width="540" />
 </a>
  </div>
-###
+
 
 <br clear="both">
 
