@@ -43,9 +43,9 @@
 <br clear="both">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=22ghpciw4rvvnvfd6bfzpl7ty&amp;theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=22ghpciw4rvvnvfd6bfzpl7ty&amp;theme=light" />
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=22ghpciw4rvvnvfd6bfzpl7ty&amp;theme=dark" alt="Spotify recently played" width="400" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=22ghpciw4rvvnvfd6bfzpl7ty&amp;theme=dark&amp;width=540" />
+  <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=22ghpciw4rvvnvfd6bfzpl7ty&amp;theme=light&amp;width=540" />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=22ghpciw4rvvnvfd6bfzpl7ty&amp;theme=dark&amp;width=540" alt="Spotify recently played" width="540" />
 </picture>
 
 ###
