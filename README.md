@@ -42,11 +42,11 @@
 
 <br clear="both">
 
-<div align="center">
-  <a href="https://open.spotify.com/user/22ghpciw4rvvnvfd6bfzpl7ty">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=22ghpciw4rvvnvfd6bfzpl7ty" alt="Spotify Músicas Tocadas Recentemente"  />
-  </a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=22ghpciw4rvvnvfd6bfzpl7ty&amp;theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=22ghpciw4rvvnvfd6bfzpl7ty&amp;theme=light" />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=22ghpciw4rvvnvfd6bfzpl7ty&amp;theme=dark" alt="Spotify recently played" width="400" />
+</picture>
 
 ###
 
